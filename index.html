@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Objects</title>
+
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="task_1">
+          <h2>Задача 1</h2>
+          <p>
+            Створи об'єкт, що описує автомобіль (виробник, модель, рік випуску,
+            середня швидкість, обсяг паливного баку, середня витрата палива на
+            100 км., водії), і наступні методи для роботи з цим об'єктом: <br />
+            
+          </p>
+          <ul>
+            <li>Метод, який виводить на екран інформацію про автомобіль.</li>
+            <li>Додавання ім’я водія у список</li>
+            <li>Перевірка водія на наявність його ім’я у списку</li>
+            <li>Підрахунок необхідного часу та кількості палива для подолання
+            переданої відстані з середньою швидкістю. Враховуй, що через кожні 4
+            години дороги водієві необхідно робити перерву на 1 годину.</li>
+          </ul>  
+          </div>
+          <p id="car-info"></p>
+
+          <div class="add-driver sub-task">
+            <label for="driver-name">Додай нового водія</label>
+            <input type="text" id="driver-name" />
+            <button id="add-driver-btn">Додати</button>
+          </div>
+          <div class="is-driver sub-task">
+            <label for="is-driver-name">Введіть ім’я для перевірки, чи є він/вона водієм</label>
+            <input type="text" id="is-driver-name" />
+            <button id="is-driver-btn">Перевірити</button>
+          </div>
+          <div class="calculate-trip sub-task">
+            <label for="distance">Введіть відстань, яку хочете поїхати</label>
+            <input type="text" id="distance" />
+            <button id="calculate-trip-btn">Перевірити</button>
+            <p id="trip-info"></p>
+          </div>
+          <div class="task_1">
+          <h2>Задача 2</h2>
+          <p>
+            Створити об'єкт, що описує час (години, хвилини, секунди), і такі функції для роботи з цим об'єктом: <br />
+            
+          </p>
+          <ul>
+            <li>Для виведення часу на екран.</li>
+            <li>Зміни часу на передану кількість секунд.</li>
+            <li>Зміни часу на передану кількість хвилин.</li>
+            <li>Зміни часу на передану кількість годин.</li>
+          </ul>  
+          </div> 
+          <div class="div">
+            <p id="time" class="time"></p>
+
+            <p>Змінити час:</p>
+            <div class="sub-task">
+                <label for="seconds">Секунди</label>
+                <input type="text" id="seconds">
+                <button id="add-seconds">Змінити секунди</button>
+            </div>
+            <div class="sub-task">
+                <label for="minutes">Хвилини</label>
+                <input type="text" id="minutes">
+                <button id="add-minutes">Змінити хвилини</button>
+            </div>
+            <div class="sub-task">
+                <label for="hours">Години</label>
+                <input type="text" id="hours">
+                <button id="add-hours">Змінити години</button>
+            </div>
+            <p id="new-time" class="new-time time"></p>
+          </div>
+          <div class="task_1">
+          <h2>Задача 3</h2>
+          <p>
+            Створи об'єкт, що описує звичайний дріб. Створи об'єкт, який має методи роботи з дробом:
+            
+          </p>
+          <ul>
+            <li>Складання 2-х об'єктів-дробів.</li>
+            <li>Віднімання 2-х об'єктів-дробів.</li>
+            <li>Множення 2-х об'єктів-дробів.</li>
+            <li>Ділення 2-х об'єктів-дробів</li>
+            <li>Скорочення об'єкта-дробу.</li>
+          </ul>  
+          </div>
+          <p>Рішення в консолі</p>
+      </div>
+    </main>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
